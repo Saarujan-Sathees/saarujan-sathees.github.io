@@ -82,16 +82,5 @@
       "C++"
     ],
     "updated_at": "2023-11-17T03:11:46Z"
-  },
-  {
-    "name": "Code-Editor",
-    "html_url": "https://github.com/Saarujan-Sathees/Code-Editor",
-    "description": "An online page which should allow you to edit code, and should be able to display more types of files and such in the future; based off of VSCode",
-    "languages": [
-      "JavaScript",
-      "CSS",
-      "HTML"
-    ],
-    "updated_at": "2023-05-30T02:30:13Z"
   }
 ]
